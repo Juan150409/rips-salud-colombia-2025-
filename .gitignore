@@ -1,0 +1,20 @@
+# Secrets & credentials
+.env
+credenciales*.txt
+*secret*
+*token*
+
+# Large data & media
+*.csv
+*.xlsx
+*.xlsm
+*.mp4
+*.mp3
+*.m4a
+
+# Python & Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
